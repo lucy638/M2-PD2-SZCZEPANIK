@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content=" Popin Art">
+    <title>Popin Art - home </title>
+    <link rel="stylesheet" href="./Popin Art - home_files/stylesheet.css">
+  </head>
+   
+
+ <!--- poner mas igme en formato galeria
+  colores de pop art, elegir una paleta. 
+  poner negritas
+
+  speech!
+-->
+  
+  <body>
+    <div class="contenedor-principal">
+      <div class="section-izquierda">
+        <header class="main-header">
+          <div class="logo">
+            <!--  <img src="logopa.png" alt="POPIN ART" /> -->
+            <h1>POPIN ART</h1>
+            <h2>¿Qué es el Pop Art?</h2>
+          </div>
+          <nav class="main-nav">
+            <ul>
+              <li><a href="http://127.0.0.1:5500/index.html">Inicio</a></li>
+              <li><a href="http://127.0.0.1:5500/pages/distintivo.html">Distintivo</a></li>
+              <li><a href="http://127.0.0.1:5500/pages/filosofia.html">Filosofía</a></li>
+              <li><a href="http://127.0.0.1:5500/pages/ramas.html">Ramas</a></li>
+              <li><a href="http://127.0.0.1:5500/pages/obras.html">Obras</a></li>
+              <li><a href="http://127.0.0.1:5500/pages/contacto.html">Contacto</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <main>
+          <div class="home-grid">
+            <section class="introdu">
+              <p>
+                Pop Art. El arte pop, surgido en los años 50 en <strong>Londes y Estados Unidos</strong>
+                , se caracteriza por su enfoque en <strong> objetos cotidianos</strong>y la
+               <strong> cultura del consumo</strong>, buscando conectar con el público general. 
+               Este movimiento incluye influencias del <strong> dadaísmo </strong> y el <strong> expresionismo </strong>
+               , destacando por el uso de colores brillantes y temáticas
+                urbanas. Entre sus principales exponentes se encuentran <strong> Andy
+                Warhol, Roy Lichtenstein</strong> y <strong>Richard Hamilton</strong>, quienes redefinieron
+                la percepción del arte en relación con la sociedad y los medios
+                masivos.
+              </p>
+            </section>
+            <aside class="home-carousel">
+              <div class="carrusel" aria-label="Galería de imágenes Pop Art">
+           
+                 <divclass="slides">
+                  <a href="http://127.0.0.1:5500/pages/obras.html" target="_blank">
+                  <img src="./Popin Art - home_files/beso v.jpeg" alt="Beso Roy Lichtenstein">
+                  <img src="./Popin Art - home_files/claes.jpg" alt="claes">
+                  </a></divclass="slides"></div><a href="http://127.0.0.1:5500/pages/obras.html" target="_blank"> </a></aside><a href="http://127.0.0.1:5500/pages/obras.html" target="_blank"> 
+          
+          <div class="footer-bar"></div>
+          </a><div class="footer-contact alt"><a href="http://127.0.0.1:5500/pages/obras.html" target="_blank">
+            <span class="contact-title"> </span></a><a href="http://127.0.0.1:5500/pages/contacto.html">CONTACTO</a> 
+            <div class="thumbs">
+              <img src="./Popin Art - home_files/icon fb.jpg" alt="icon1">
+              <img src="./Popin Art - home_files/icon ig.jpg" alt="icon2">
+              <img src="./Popin Art - home_files/icon yt.jpg" alt="icon3">
+            
+      </div></div></div></main>
+
+    
+  <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</div></div></body></html>
